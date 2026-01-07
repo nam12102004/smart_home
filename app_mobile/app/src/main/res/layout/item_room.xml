@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:id="@+id/card"
+  android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:layout_marginBottom="12dp"
+  app:cardUseCompatPadding="true"
+  app:cardCornerRadius="12dp"
+  app:cardElevation="2dp">
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:gravity="center_vertical">
+
+      <TextView
+        android:id="@+id/tv_room_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text=""
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+      <ImageView
+        android:id="@+id/btn_add_device_to_room"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:contentDescription="Add device"
+        android:src="@android:drawable/ic_input_add" />
+
+      <ImageView
+        android:id="@+id/btn_delete_room"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginStart="8dp"
+        android:contentDescription="Delete room"
+        android:src="@android:drawable/ic_menu_delete" />
+
+      <ImageView
+        android:id="@+id/img_arrow"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:contentDescription="Expand"
+        android:src="@android:drawable/arrow_down_float"
+        android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+      android:id="@+id/devices_container"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:visibility="gone"
+      android:layout_marginTop="12dp" />
+
+  </LinearLayout>
+
+</androidx.cardview.widget.CardView>

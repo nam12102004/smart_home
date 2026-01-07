@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:padding="8dp">
+
+  <Spinner
+    android:id="@+id/spDevice"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintEnd_toStartOf="@id/btnRemove" />
+
+  <com.google.android.material.button.MaterialButton
+    android:id="@+id/btnRemove"
+    style="@style/Widget.Material3.Button.TextButton"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="X"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent" />
+
+  <Spinner
+    android:id="@+id/spControl"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@id/spDevice"
+    app:layout_constraintEnd_toStartOf="@id/switchValue" />
+
+  <com.google.android.material.switchmaterial.SwitchMaterial
+    android:id="@+id/switchValue"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:text="Bật"
+    app:layout_constraintTop_toBottomOf="@id/spDevice"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+  <EditText
+    android:id="@+id/edtDelay"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:hint="Delay (s, từ lúc chạy)"
+    android:inputType="number"
+    app:layout_constraintTop_toBottomOf="@id/spControl"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toStartOf="@id/edtDuration" />
+
+  <EditText
+    android:id="@+id/edtDuration"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:hint="Duration (s, 0=∞)"
+    android:inputType="number"
+    app:layout_constraintTop_toBottomOf="@id/spControl"
+    app:layout_constraintStart_toEndOf="@id/edtDelay"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

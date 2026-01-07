@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:orientation="vertical"
+  android:padding="16dp">
+
+  <EditText
+    android:id="@+id/edtScheduleName"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Tên lịch trình" />
+
+  <Spinner
+    android:id="@+id/spPriority"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp" />
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="360dp"
+    android:layout_marginTop="12dp"
+    android:orientation="horizontal"
+    android:weightSum="2">
+
+    <!-- Time panel (single timepoint) -->
+    <LinearLayout
+      android:layout_width="0dp"
+      android:layout_height="match_parent"
+      android:layout_weight="1"
+      android:orientation="vertical">
+
+      <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thời gian chạy"
+        android:textStyle="bold" />
+
+      <TextView
+        android:id="@+id/txtRunAt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Chưa chọn"
+        android:textSize="14sp" />
+
+      <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPickRunAt"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Chọn ngày + giờ" />
+
+    </LinearLayout>
+
+    <!-- Actions panel -->
+    <LinearLayout
+      android:layout_width="0dp"
+      android:layout_height="match_parent"
+      android:layout_marginStart="10dp"
+      android:layout_weight="1"
+      android:orientation="vertical">
+
+      <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hành động"
+        android:textStyle="bold" />
+
+      <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+          android:id="@+id/stepContainer"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical" />
+
+      </androidx.core.widget.NestedScrollView>
+
+      <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddStep"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thêm hành động" />
+
+    </LinearLayout>
+
+  </LinearLayout>
+
+</LinearLayout>

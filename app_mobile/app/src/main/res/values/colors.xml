@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="app_white">#FFFFFF</color>
+
+  <!-- Bottom navigation (dark) -->
+  <color name="bottom_nav_bg">#1E1E1E</color>
+  <color name="bottom_nav_item_selected">#FFFFFF</color>
+  <color name="bottom_nav_item_unselected">#8A8A8A</color>
+</resources>

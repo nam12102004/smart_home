@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:background="@color/app_white"
+  android:padding="16dp">
+
+  <com.google.android.material.button.MaterialButtonToggleGroup
+    android:id="@+id/modeToggle"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    app:singleSelection="true"
+    app:selectionRequired="true"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
+
+    <com.google.android.material.button.MaterialButton
+      android:id="@+id/btnDevice"
+      style="@style/Widget.Material3.Button.TonalButton"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_weight="1"
+      android:text="Thiết bị" />
+
+    <com.google.android.material.button.MaterialButton
+      android:id="@+id/btnAutomation"
+      style="@style/Widget.Material3.Button.TonalButton"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_weight="1"
+      android:text="Tự động hóa" />
+
+  </com.google.android.material.button.MaterialButtonToggleGroup>
+
+  <LinearLayout
+    android:id="@+id/devicePanel"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:orientation="vertical"
+    android:layout_marginTop="12dp"
+    app:layout_constraintTop_toBottomOf="@id/modeToggle"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
+
+    <androidx.recyclerview.widget.RecyclerView
+      android:id="@+id/rvDevicePick"
+      android:layout_width="match_parent"
+      android:layout_height="140dp" />
+
+    <ScrollView
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="1"
+      android:layout_marginTop="12dp">
+
+      <LinearLayout
+        android:id="@+id/chartsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+    </ScrollView>
+  </LinearLayout>
+
+  <LinearLayout
+    android:id="@+id/automationPanel"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:orientation="vertical"
+    android:layout_marginTop="12dp"
+    android:visibility="gone"
+    app:layout_constraintTop_toBottomOf="@id/modeToggle"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
+
+    <com.google.android.material.button.MaterialButtonToggleGroup
+      android:id="@+id/kindToggle"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:singleSelection="true"
+      app:selectionRequired="true">
+
+      <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPlanHistory"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Kế hoạch" />
+
+      <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnScheduleHistory"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Lịch trình" />
+
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    <androidx.recyclerview.widget.RecyclerView
+      android:id="@+id/rvHistory"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="1"
+      android:layout_marginTop="12dp" />
+
+  </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
